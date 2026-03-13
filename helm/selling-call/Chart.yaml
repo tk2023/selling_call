@@ -1,0 +1,6 @@
+apiVersion: v2
+name: selling-call
+description: Selling Call Next.js web app
+type: application
+version: 0.1.0
+appVersion: "1.0.0"
